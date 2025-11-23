@@ -254,14 +254,12 @@ h4 {
   text-decoration: underline;
 }
 
-/* shared error message style for forms */
 .error {
   color: #c00;
   font-size: 0.9em;
   margin-top: 4px;
 }
 
-/* Responsive breakpoints */
 @media (max-width: 900px) {
   .header {
     flex-direction: column;
