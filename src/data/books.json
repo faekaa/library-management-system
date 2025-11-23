@@ -1,0 +1,32 @@
+[
+  {
+    "book_id": 1,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "isbn": "978-0735211292",
+    "category": "Self-help",
+    "available": true,
+    "cover": "atomic_habits.jpeg",
+    "description": "Practical strategies for forming good habits, breaking bad ones, and mastering the tiny behaviors that lead to remarkable results."
+  },
+  {
+    "book_id": 2,
+    "title": "It Ends With Us",
+    "author": "Colleen Hoover",
+    "isbn": "978-1501110368",
+    "category": "Romance",
+    "available": false,
+    "cover": "it_end_with_us.jpeg",
+    "description": "A heartfelt contemporary romance that explores complex relationships and difficult choices."
+  },
+  {
+    "book_id": 3,
+    "title": "Digital Access",
+    "author": "Unknown",
+    "isbn": "978-0000000000",
+    "category": "Reference",
+    "available": true,
+    "cover": "book.jpg",
+    "description": "An overview of digital access trends, licensing and resource discovery for libraries and institutions."
+  }
+]
