@@ -7,7 +7,6 @@ body {
   color: #3b2f2f; /* dark brown */
 }
 
-/* make sizing predictable for responsive layouts */
 *,
 *::before,
 *::after {
